@@ -1,0 +1,164 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Fredoka", sans-serif;
+      align-items: center;
+    }
+
+
+    
+.header {
+    font-family: "Fredoka", sans-serif;
+    background-color: #006633;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-evenly;
+        }
+
+.nav-container {
+    background-color: #006633;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-between;
+      }
+
+.logo {
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+    }
+
+.nav-links a {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600; /* Semi-negrita */
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffcc00; /* Amarillo Krispy Kreme */
+}
+
+.icons img {
+    height: 30px;
+    margin-left: 15px;
+        }
+
+/* Categorías */
+.categorias-menu {
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-wrap: wrap;          
+    justify-content: space-around; 
+    gap: 20px;             
+    padding: 20px;
+}
+
+.categoria a {
+    box-shadow: 25px 10px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #006442;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    width: 160px;   /* Tamaño fijo */
+    height: 160px;  /* Tamaño fijo */
+    transition: transform 0.3s ease, background-color 0.3s ease;   
+}
+
+.categoria a img {
+    max-width: 80px;
+    max-height: 80px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+.categoria a p {
+    color: white;
+    margin: 0;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+}
+
+.categoria a:hover {
+    background-color: #024f35; 
+    color: #ffcc00; 
+    transform: translateY(-5px); 
+}
+
+.FRESHDAILY {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.categoria.activa {
+    text-decoration: none;
+    outline: 3px solid #ffcc00;
+    transform: scale(1.05);
+}
+
+.categorias-menu a {
+    text-decoration: none; 
+    color: inherit;        
+}
+
+.categorias-menu a p {
+    margin: 5px 0 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/*PIE DE PAGINA*/
+.footer-kk {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #006b3f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid white;
+}
+
+.footer-kk .footer-logo {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+.footer-kk .stay-tuned {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.footer-kk .stay-tuned span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.footer-kk .social-icons img {
+    width: 30px;
+    margin: 0 5px;
+}
+
+.footer-links {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8em;
+    margin-top: 15px;
+    color: #eee;
+}

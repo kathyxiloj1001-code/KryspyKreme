@@ -1,0 +1,176 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Fredoka", sans-serif;
+      align-items: center;
+    }
+
+
+    
+.header {
+    font-family: "Fredoka", sans-serif;
+    background-color: #006633;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-evenly;
+        }
+
+.nav-container {
+    background-color: #006633;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-between;
+      }
+
+.logo {
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+    }
+
+.nav-links a {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600; /* Semi-negrita */
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffcc00; /* Amarillo Krispy Kreme */
+}
+
+.icons img {
+    height: 30px;
+    margin-left: 15px;
+        }
+
+.CELEBRATIONS {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*COTIZA*/
+.cotiza-evento {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #006b3f; /* verde KK */
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.cotiza-evento h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.cotiza-evento h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    border-bottom: 2px solid white;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.cotiza-evento p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    margin: 20px 0;
+}
+
+.btn-agendar {
+    font-family: 'Montserrat', sans-serif;
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #c8102e; /* rojo KK */
+    color: white;
+    font-weight: bold;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-agendar:hover {
+    background-color: #a30d23;
+}
+
+.galeria-eventos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria-eventos img {
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    transform: rotate(-2deg);
+    transition: transform 0.3s ease;
+}
+
+.galeria-eventos img:nth-child(2) {
+    transform: rotate(0deg);
+}
+
+.galeria-eventos img:nth-child(3) {
+    transform: rotate(2deg);
+}
+
+.galeria-eventos img:hover {
+    transform: scale(1.05);
+}
+
+/*PIE DE PAGINA*/
+.footer-kk {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #006b3f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid white;
+}
+
+.footer-kk .footer-logo {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+.footer-kk .stay-tuned {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.footer-kk .stay-tuned span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.footer-kk .social-icons img {
+    width: 30px;
+    margin: 0 5px;
+}
+
+.footer-links {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8em;
+    margin-top: 15px;
+    color: #eee;
+}
